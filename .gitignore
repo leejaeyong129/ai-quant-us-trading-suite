@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+
+# Cached raw market data & heavy binary checkpoints (keep summary JSONs)
+data_cache/
+checkpoints/*.pt

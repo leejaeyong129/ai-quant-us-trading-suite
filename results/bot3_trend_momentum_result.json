@@ -1,0 +1,8825 @@
+{
+  "bot_id": "bot3_trend_momentum",
+  "bot_name": "Bot 3: Momentum & Trend-Following AI (Transformer)",
+  "architecture": "2-Layer Transformer Encoder + Positional Encoding (3-Seed Ensemble, 30d Window)",
+  "strategy_profile": "Momentum Breakout & Trend-Following (+5.5 ATR Wide Target / 1.85 ATR Trailing Chandelier Stop)",
+  "fold_diagnostics": [
+    {
+      "cutoff_date": "2022-01-01",
+      "train_samples": 2451,
+      "val_samples": 585,
+      "calibrated_threshold": 0.5145,
+      "val_selected_trades": 220,
+      "val_win_rate_pct": 48.18
+    },
+    {
+      "cutoff_date": "2023-01-01",
+      "train_samples": 3144,
+      "val_samples": 60,
+      "calibrated_threshold": 0.4714,
+      "val_selected_trades": 33,
+      "val_win_rate_pct": 0.0
+    },
+    {
+      "cutoff_date": "2024-01-01",
+      "train_samples": 3330,
+      "val_samples": 427,
+      "calibrated_threshold": 0.4745,
+      "val_selected_trades": 171,
+      "val_win_rate_pct": 59.06
+    },
+    {
+      "cutoff_date": "2025-01-01",
+      "train_samples": 3757,
+      "val_samples": 509,
+      "calibrated_threshold": 0.3967,
+      "val_selected_trades": 369,
+      "val_win_rate_pct": 59.62
+    }
+  ],
+  "metrics": {
+    "initial_capital": 100000.0,
+    "final_equity": 158206.36,
+    "total_return_pct": 58.21,
+    "cagr_pct": 9.67,
+    "annual_volatility_pct": 11.78,
+    "max_drawdown_pct": -16.03,
+    "sharpe_ratio": 0.843,
+    "sortino_ratio": 0.722,
+    "calmar_ratio": 0.603,
+    "total_trades": 96,
+    "win_rate_pct": 47.92,
+    "profit_factor": 1.674,
+    "payoff_ratio": 1.966,
+    "avg_win_pct": 10.567,
+    "avg_loss_pct": -5.376,
+    "expectancy_per_trade_pct": 2.263,
+    "avg_hold_days": 24.21,
+    "composite_risk_win_score": 51.65
+  },
+  "equity_curve": [
+    {
+      "date": "2022-01-03",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-04",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-05",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-06",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-07",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-10",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-11",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-12",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-13",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-14",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-18",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-19",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-20",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-21",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-24",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-25",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-26",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-27",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-28",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-01-31",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-02-01",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-02-02",
+      "equity": 100000.0,
+      "cash": 100000.0,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-02-03",
+      "equity": 99552.61,
+      "cash": 75995.2,
+      "active_positions": 1
+    },
+    {
+      "date": "2022-02-04",
+      "equity": 99586.03,
+      "cash": 75995.2,
+      "active_positions": 1
+    },
+    {
+      "date": "2022-02-07",
+      "equity": 98912.35,
+      "cash": 75995.2,
+      "active_positions": 1
+    },
+    {
+      "date": "2022-02-08",
+      "equity": 98944.94,
+      "cash": 75995.2,
+      "active_positions": 1
+    },
+    {
+      "date": "2022-02-09",
+      "equity": 99320.41,
+      "cash": 52181.84,
+      "active_positions": 2
+    },
+    {
+      "date": "2022-02-10",
+      "equity": 98268.82,
+      "cash": 52181.84,
+      "active_positions": 2
+    },
+    {
+      "date": "2022-02-11",
+      "equity": 97084.32,
+      "cash": 52181.84,
+      "active_positions": 2
+    },
+    {
+      "date": "2022-02-14",
+      "equity": 97321.49,
+      "cash": 52181.84,
+      "active_positions": 2
+    },
+    {
+      "date": "2022-02-15",
+      "equity": 98028.22,
+      "cash": 52181.84,
+      "active_positions": 2
+    },
+    {
+      "date": "2022-02-16",
+      "equity": 98181.74,
+      "cash": 52181.84,
+      "active_positions": 2
+    },
+    {
+      "date": "2022-02-17",
+      "equity": 96829.73,
+      "cash": 52181.84,
+      "active_positions": 2
+    },
+    {
+      "date": "2022-02-18",
+      "equity": 96381.92,
+      "cash": 73767.95,
+      "active_positions": 1
+    },
+    {
+      "date": "2022-02-22",
+      "equity": 95979.11,
+      "cash": 73767.95,
+      "active_positions": 1
+    },
+    {
+      "date": "2022-02-23",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-02-24",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-02-25",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-02-28",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-01",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-02",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-03",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-04",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-07",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-08",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-09",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-10",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-11",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-14",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-15",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-16",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-17",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-18",
+      "equity": 95668.02,
+      "cash": 95668.02,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-03-21",
+      "equity": 95839.66,
+      "cash": 26773.27,
+      "active_positions": 3
+    },
+    {
+      "date": "2022-03-22",
+      "equity": 96302.65,
+      "cash": 26773.27,
+      "active_positions": 3
+    },
+    {
+      "date": "2022-03-23",
+      "equity": 94795.59,
+      "cash": 3837.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2022-03-24",
+      "equity": 98218.05,
+      "cash": 3837.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2022-03-25",
+      "equity": 97919.6,
+      "cash": 3837.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2022-03-28",
+      "equity": 99045.22,
+      "cash": 3837.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2022-03-29",
+      "equity": 100250.0,
+      "cash": 3837.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2022-03-30",
+      "equity": 99053.76,
+      "cash": 3837.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2022-03-31",
+      "equity": 97438.82,
+      "cash": 3837.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2022-04-01",
+      "equity": 97272.17,
+      "cash": 3837.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2022-04-04",
+      "equity": 98925.85,
+      "cash": 3837.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2022-04-05",
+      "equity": 96683.27,
+      "cash": 3837.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2022-04-06",
+      "equity": 93288.81,
+      "cash": 24667.86,
+      "active_positions": 3
+    },
+    {
+      "date": "2022-04-07",
+      "equity": 93439.63,
+      "cash": 24667.86,
+      "active_positions": 3
+    },
+    {
+      "date": "2022-04-08",
+      "equity": 92610.01,
+      "cash": 24667.86,
+      "active_positions": 3
+    },
+    {
+      "date": "2022-04-11",
+      "equity": 90720.77,
+      "cash": 68000.19,
+      "active_positions": 1
+    },
+    {
+      "date": "2022-04-12",
+      "equity": 90636.58,
+      "cash": 68000.19,
+      "active_positions": 1
+    },
+    {
+      "date": "2022-04-13",
+      "equity": 90895.85,
+      "cash": 68000.19,
+      "active_positions": 1
+    },
+    {
+      "date": "2022-04-14",
+      "equity": 90610.76,
+      "cash": 68000.19,
+      "active_positions": 1
+    },
+    {
+      "date": "2022-04-18",
+      "equity": 90620.05,
+      "cash": 68000.19,
+      "active_positions": 1
+    },
+    {
+      "date": "2022-04-19",
+      "equity": 90985.2,
+      "cash": 68000.19,
+      "active_positions": 1
+    },
+    {
+      "date": "2022-04-20",
+      "equity": 90968.16,
+      "cash": 68000.19,
+      "active_positions": 1
+    },
+    {
+      "date": "2022-04-21",
+      "equity": 90624.7,
+      "cash": 68000.19,
+      "active_positions": 1
+    },
+    {
+      "date": "2022-04-22",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-04-25",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-04-26",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-04-27",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-04-28",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-04-29",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-02",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-03",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-04",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-05",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-06",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-09",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-10",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-11",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-12",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-13",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-16",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-17",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-18",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-19",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-20",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-23",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-24",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-25",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-26",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-27",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-05-31",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-01",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-02",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-03",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-06",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-07",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-08",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-09",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-10",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-13",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-14",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-15",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-16",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-17",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-21",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-22",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-23",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-24",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-27",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-28",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-29",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-06-30",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-01",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-05",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-06",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-07",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-08",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-11",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-12",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-13",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-14",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-15",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-18",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-19",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-20",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-21",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-22",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-25",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-26",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-27",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-28",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-07-29",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-01",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-02",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-03",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-04",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-05",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-08",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-09",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-10",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-11",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-12",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-15",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-16",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-17",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-18",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-19",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-22",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-23",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-24",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-25",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-26",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-29",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-30",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-08-31",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-01",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-02",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-06",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-07",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-08",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-09",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-12",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-13",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-14",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-15",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-16",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-19",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-20",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-21",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-22",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-23",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-26",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-27",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-28",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-29",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-09-30",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-03",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-04",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-05",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-06",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-07",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-10",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-11",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-12",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-13",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-14",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-17",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-18",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-19",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-20",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-21",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-24",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-25",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-26",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-27",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-28",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-10-31",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-01",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-02",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-03",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-04",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-07",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-08",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-09",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-10",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-11",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-14",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-15",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-16",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-17",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-18",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-21",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-22",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-23",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-25",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-28",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-29",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-11-30",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-01",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-02",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-05",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-06",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-07",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-08",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-09",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-12",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-13",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-14",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-15",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-16",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-19",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-20",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-21",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-22",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-23",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-27",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-28",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-29",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2022-12-30",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-01-03",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-01-04",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-01-05",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-01-06",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-01-09",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-01-10",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-01-11",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-01-12",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-01-13",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-01-17",
+      "equity": 90290.25,
+      "cash": 90290.25,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-01-18",
+      "equity": 89866.89,
+      "cash": 68616.25,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-01-19",
+      "equity": 89712.19,
+      "cash": 68616.25,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-01-20",
+      "equity": 90105.19,
+      "cash": 68616.25,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-01-23",
+      "equity": 91699.47,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-01-24",
+      "equity": 91762.32,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-01-25",
+      "equity": 91839.9,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-01-26",
+      "equity": 92652.17,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-01-27",
+      "equity": 93376.65,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-01-30",
+      "equity": 91660.19,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-01-31",
+      "equity": 92428.84,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-01",
+      "equity": 94346.53,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-02",
+      "equity": 95588.15,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-03",
+      "equity": 94618.62,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-06",
+      "equity": 94468.66,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-07",
+      "equity": 96057.33,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-08",
+      "equity": 95849.2,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-09",
+      "equity": 95813.98,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-10",
+      "equity": 94582.2,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-13",
+      "equity": 95468.31,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-14",
+      "equity": 96874.23,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-15",
+      "equity": 96699.16,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-16",
+      "equity": 95477.53,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-17",
+      "equity": 94687.11,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-21",
+      "equity": 93366.12,
+      "cash": 46975.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-02-22",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-02-23",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-02-24",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-02-27",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-02-28",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-01",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-02",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-03",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-06",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-07",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-08",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-09",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-10",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-13",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-14",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-15",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-16",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-17",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-20",
+      "equity": 93097.77,
+      "cash": 93097.77,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-03-21",
+      "equity": 93256.18,
+      "cash": 70749.83,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-03-22",
+      "equity": 92950.14,
+      "cash": 70749.83,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-03-23",
+      "equity": 93213.4,
+      "cash": 70749.83,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-03-24",
+      "equity": 93548.9,
+      "cash": 48381.63,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-03-27",
+      "equity": 93056.61,
+      "cash": 48381.63,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-03-28",
+      "equity": 92844.96,
+      "cash": 48381.63,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-03-29",
+      "equity": 93676.78,
+      "cash": 48381.63,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-03-30",
+      "equity": 94139.24,
+      "cash": 25778.84,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-03-31",
+      "equity": 95180.68,
+      "cash": 25778.84,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-04-03",
+      "equity": 95125.05,
+      "cash": 25778.84,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-04-04",
+      "equity": 94915.24,
+      "cash": 25778.84,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-04-05",
+      "equity": 94426.15,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-06",
+      "equity": 95386.91,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-10",
+      "equity": 95678.05,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-11",
+      "equity": 94660.22,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-12",
+      "equity": 93847.09,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-13",
+      "equity": 95079.48,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-14",
+      "equity": 94930.96,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-17",
+      "equity": 95454.33,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-18",
+      "equity": 95999.23,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-19",
+      "equity": 96214.42,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-20",
+      "equity": 95023.0,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-21",
+      "equity": 95049.3,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-24",
+      "equity": 94638.59,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-25",
+      "equity": 92650.08,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-26",
+      "equity": 94904.12,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-27",
+      "equity": 96960.4,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-04-28",
+      "equity": 97956.15,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-01",
+      "equity": 98751.78,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-02",
+      "equity": 97682.18,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-03",
+      "equity": 96946.1,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-04",
+      "equity": 96581.59,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-05",
+      "equity": 98857.2,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-08",
+      "equity": 99158.9,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-09",
+      "equity": 98284.96,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-10",
+      "equity": 99340.09,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-11",
+      "equity": 98939.4,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-12",
+      "equity": 98530.95,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-15",
+      "equity": 99296.47,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-16",
+      "equity": 99573.0,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-17",
+      "equity": 101193.14,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-18",
+      "equity": 103497.97,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-19",
+      "equity": 103043.69,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-22",
+      "equity": 103290.11,
+      "cash": 3047.45,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-23",
+      "equity": 101808.56,
+      "cash": 27206.32,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-05-24",
+      "equity": 101338.82,
+      "cash": 2897.22,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-05-25",
+      "equity": 109768.42,
+      "cash": 35490.92,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-05-26",
+      "equity": 111553.84,
+      "cash": 36063.08,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-05-30",
+      "equity": 112182.55,
+      "cash": 36063.08,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-05-31",
+      "equity": 110312.05,
+      "cash": 36063.08,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-06-01",
+      "equity": 112047.66,
+      "cash": 36063.08,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-06-02",
+      "equity": 112255.06,
+      "cash": 59965.32,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-06-05",
+      "equity": 112415.57,
+      "cash": 59965.32,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-06-06",
+      "equity": 112166.36,
+      "cash": 33036.97,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-06-07",
+      "equity": 109559.78,
+      "cash": 33036.97,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-06-08",
+      "equity": 110642.01,
+      "cash": 6698.11,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-06-09",
+      "equity": 111065.04,
+      "cash": 6698.11,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-06-12",
+      "equity": 112699.53,
+      "cash": 6698.11,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-06-13",
+      "equity": 114210.85,
+      "cash": 6698.11,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-06-14",
+      "equity": 115992.98,
+      "cash": 6698.11,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-06-15",
+      "equity": 117231.25,
+      "cash": 6698.11,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-06-16",
+      "equity": 116306.74,
+      "cash": 6698.11,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-06-20",
+      "equity": 116611.7,
+      "cash": 6698.11,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-06-21",
+      "equity": 114833.05,
+      "cash": 6698.11,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-06-22",
+      "equity": 116156.52,
+      "cash": 6698.11,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-06-23",
+      "equity": 114777.44,
+      "cash": 6698.11,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-06-26",
+      "equity": 111991.92,
+      "cash": 33060.61,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-06-27",
+      "equity": 113050.25,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-06-28",
+      "equity": 112577.2,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-06-29",
+      "equity": 112317.39,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-06-30",
+      "equity": 113767.86,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-03",
+      "equity": 113910.57,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-05",
+      "equity": 113843.2,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-06",
+      "equity": 113481.81,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-07",
+      "equity": 113667.26,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-10",
+      "equity": 113452.19,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-11",
+      "equity": 113744.96,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-12",
+      "equity": 115134.77,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-13",
+      "equity": 117052.46,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-14",
+      "equity": 116693.92,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-17",
+      "equity": 117649.5,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-18",
+      "equity": 118602.59,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-19",
+      "equity": 118306.45,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-20",
+      "equity": 116554.91,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-21",
+      "equity": 115629.31,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-24",
+      "equity": 115884.86,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-25",
+      "equity": 116817.74,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-26",
+      "equity": 116565.11,
+      "cash": 56526.0,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-07-27",
+      "equity": 116301.4,
+      "cash": 28266.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-07-28",
+      "equity": 118091.12,
+      "cash": 28266.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-07-31",
+      "equity": 118121.66,
+      "cash": 28266.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-08-01",
+      "equity": 117626.91,
+      "cash": 60514.46,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-08-02",
+      "equity": 115337.46,
+      "cash": 32450.44,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-08-03",
+      "equity": 115457.69,
+      "cash": 32450.44,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-08-04",
+      "equity": 115353.62,
+      "cash": 32450.44,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-08-07",
+      "equity": 116775.91,
+      "cash": 32450.44,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-08-08",
+      "equity": 115875.09,
+      "cash": 60362.95,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-08-09",
+      "equity": 114210.77,
+      "cash": 60362.95,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-08-10",
+      "equity": 114115.64,
+      "cash": 60362.95,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-08-11",
+      "equity": 113465.49,
+      "cash": 85678.27,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-08-14",
+      "equity": 113845.1,
+      "cash": 85678.27,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-08-15",
+      "equity": 113512.66,
+      "cash": 85678.27,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-08-16",
+      "equity": 113281.04,
+      "cash": 85678.27,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-08-17",
+      "equity": 113542.69,
+      "cash": 85678.27,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-08-18",
+      "equity": 113015.09,
+      "cash": 85678.27,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-08-21",
+      "equity": 113210.26,
+      "cash": 85678.27,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-08-22",
+      "equity": 113362.54,
+      "cash": 85678.27,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-08-23",
+      "equity": 114068.15,
+      "cash": 85678.27,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-08-24",
+      "equity": 113512.66,
+      "cash": 85678.27,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-08-25",
+      "equity": 113534.11,
+      "cash": 85678.27,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-08-28",
+      "equity": 113776.47,
+      "cash": 85678.27,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-08-29",
+      "equity": 114540.0,
+      "cash": 85678.27,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-08-30",
+      "equity": 114925.01,
+      "cash": 58172.36,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-08-31",
+      "equity": 115038.22,
+      "cash": 58172.36,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-09-01",
+      "equity": 114454.69,
+      "cash": 58172.36,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-09-05",
+      "equity": 114687.65,
+      "cash": 30747.54,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-09-06",
+      "equity": 112587.14,
+      "cash": 30747.54,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-09-07",
+      "equity": 111027.22,
+      "cash": 29723.75,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-09-08",
+      "equity": 111241.05,
+      "cash": 29723.75,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-09-11",
+      "equity": 111429.44,
+      "cash": 29723.75,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-09-12",
+      "equity": 110230.27,
+      "cash": 3109.21,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-09-13",
+      "equity": 111312.42,
+      "cash": 3109.21,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-09-14",
+      "equity": 112092.3,
+      "cash": 3109.21,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-09-15",
+      "equity": 109864.17,
+      "cash": 3109.21,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-09-18",
+      "equity": 109310.07,
+      "cash": 27052.49,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-09-19",
+      "equity": 109184.76,
+      "cash": 27052.49,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-09-20",
+      "equity": 107254.25,
+      "cash": 27052.49,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-09-21",
+      "equity": 106080.32,
+      "cash": 78104.37,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-09-22",
+      "equity": 106039.57,
+      "cash": 78104.37,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-09-25",
+      "equity": 106224.02,
+      "cash": 78104.37,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-09-26",
+      "equity": 105396.87,
+      "cash": 105396.87,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-09-27",
+      "equity": 105396.87,
+      "cash": 105396.87,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-09-28",
+      "equity": 105396.87,
+      "cash": 105396.87,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-09-29",
+      "equity": 105396.87,
+      "cash": 105396.87,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-10-02",
+      "equity": 105396.87,
+      "cash": 105396.87,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-10-03",
+      "equity": 105396.87,
+      "cash": 105396.87,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-10-04",
+      "equity": 105396.87,
+      "cash": 105396.87,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-10-05",
+      "equity": 105396.87,
+      "cash": 105396.87,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-10-06",
+      "equity": 105396.87,
+      "cash": 105396.87,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-10-09",
+      "equity": 105396.87,
+      "cash": 105396.87,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-10-10",
+      "equity": 105396.87,
+      "cash": 105396.87,
+      "active_positions": 0
+    },
+    {
+      "date": "2023-10-11",
+      "equity": 106054.72,
+      "cash": 54796.25,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-10-12",
+      "equity": 105915.19,
+      "cash": 29319.94,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-10-13",
+      "equity": 104546.32,
+      "cash": 29319.94,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-10-16",
+      "equity": 105192.37,
+      "cash": 29319.94,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-10-17",
+      "equity": 103903.01,
+      "cash": 29319.94,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-10-18",
+      "equity": 102533.17,
+      "cash": 52503.23,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-10-19",
+      "equity": 102362.36,
+      "cash": 27859.91,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-10-20",
+      "equity": 101260.59,
+      "cash": 27859.91,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-10-23",
+      "equity": 101233.88,
+      "cash": 51914.5,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-10-24",
+      "equity": 101745.04,
+      "cash": 51914.5,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-10-25",
+      "equity": 100537.47,
+      "cash": 75279.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-10-26",
+      "equity": 99589.94,
+      "cash": 75279.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-10-27",
+      "equity": 99732.29,
+      "cash": 75279.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-10-30",
+      "equity": 100288.36,
+      "cash": 75279.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-10-31",
+      "equity": 100347.67,
+      "cash": 75279.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-11-01",
+      "equity": 100937.84,
+      "cash": 75279.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-11-02",
+      "equity": 101104.66,
+      "cash": 75279.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-11-03",
+      "equity": 101436.8,
+      "cash": 75279.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-11-06",
+      "equity": 101713.35,
+      "cash": 75279.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-11-07",
+      "equity": 102009.92,
+      "cash": 75279.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2023-11-08",
+      "equity": 102263.26,
+      "cash": 50771.96,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-11-09",
+      "equity": 102012.69,
+      "cash": 50771.96,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-11-10",
+      "equity": 103247.34,
+      "cash": 50771.96,
+      "active_positions": 2
+    },
+    {
+      "date": "2023-11-13",
+      "equity": 102857.47,
+      "cash": 1292.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-11-14",
+      "equity": 104492.12,
+      "cash": 1292.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-11-15",
+      "equity": 104652.42,
+      "cash": 1292.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-11-16",
+      "equity": 105416.55,
+      "cash": 1292.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-11-17",
+      "equity": 104981.77,
+      "cash": 1292.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-11-20",
+      "equity": 106286.03,
+      "cash": 1292.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-11-21",
+      "equity": 105647.76,
+      "cash": 1292.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-11-22",
+      "equity": 106295.81,
+      "cash": 1292.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-11-24",
+      "equity": 106064.08,
+      "cash": 1292.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-11-27",
+      "equity": 106059.07,
+      "cash": 1292.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-11-28",
+      "equity": 106537.21,
+      "cash": 1292.38,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-11-29",
+      "equity": 106435.78,
+      "cash": 29803.93,
+      "active_positions": 3
+    },
+    {
+      "date": "2023-11-30",
+      "equity": 106560.69,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-01",
+      "equity": 106661.81,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-04",
+      "equity": 105682.54,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-05",
+      "equity": 106505.99,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-06",
+      "equity": 105856.28,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-07",
+      "equity": 106812.04,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-08",
+      "equity": 107452.27,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-11",
+      "equity": 107234.69,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-12",
+      "equity": 107973.91,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-13",
+      "equity": 109103.21,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-14",
+      "equity": 108615.38,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-15",
+      "equity": 108951.15,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-18",
+      "equity": 109171.61,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-19",
+      "equity": 109652.96,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-20",
+      "equity": 108419.31,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-21",
+      "equity": 109155.6,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-22",
+      "equity": 109174.4,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-26",
+      "equity": 109383.22,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-27",
+      "equity": 109460.42,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-28",
+      "equity": 109596.99,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2023-12-29",
+      "equity": 109312.04,
+      "cash": 4223.05,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-01-02",
+      "equity": 107615.54,
+      "cash": 29373.81,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-01-03",
+      "equity": 107098.95,
+      "cash": 29373.81,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-01-04",
+      "equity": 106699.11,
+      "cash": 29373.81,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-01-05",
+      "equity": 106753.37,
+      "cash": 29373.81,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-01-08",
+      "equity": 108139.0,
+      "cash": 29373.81,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-01-09",
+      "equity": 108571.17,
+      "cash": 3543.75,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-01-10",
+      "equity": 109970.97,
+      "cash": 3543.75,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-01-11",
+      "equity": 110373.14,
+      "cash": 3543.75,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-01-12",
+      "equity": 110609.79,
+      "cash": 3543.75,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-01-16",
+      "equity": 111453.42,
+      "cash": 3543.75,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-01-17",
+      "equity": 110936.19,
+      "cash": 3543.75,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-01-18",
+      "equity": 112332.24,
+      "cash": 57600.41,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-01-19",
+      "equity": 114118.64,
+      "cash": 30500.35,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-01-22",
+      "equity": 113980.09,
+      "cash": 30500.35,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-01-23",
+      "equity": 114445.83,
+      "cash": 30500.35,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-01-24",
+      "equity": 115737.08,
+      "cash": 30500.35,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-01-25",
+      "equity": 116611.81,
+      "cash": 30500.35,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-01-26",
+      "equity": 116319.53,
+      "cash": 30500.35,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-01-29",
+      "equity": 117663.93,
+      "cash": 30500.35,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-01-30",
+      "equity": 117646.42,
+      "cash": 61712.07,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-01-31",
+      "equity": 115417.12,
+      "cash": 88564.82,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-02-01",
+      "equity": 115835.87,
+      "cash": 88564.82,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-02-02",
+      "equity": 116338.36,
+      "cash": 88564.82,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-02-05",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-06",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-07",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-08",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-09",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-12",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-13",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-14",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-15",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-16",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-20",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-21",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-22",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-23",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-26",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-27",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-28",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-02-29",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-03-01",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-03-04",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-03-05",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-03-06",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-03-07",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-03-08",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-03-11",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-03-12",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-03-13",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-03-14",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-03-15",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-03-18",
+      "equity": 115942.99,
+      "cash": 115942.99,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-03-19",
+      "equity": 115711.39,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-03-20",
+      "equity": 116032.39,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-03-21",
+      "equity": 115818.4,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-03-22",
+      "equity": 116413.46,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-03-25",
+      "equity": 116282.06,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-03-26",
+      "equity": 116394.68,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-03-27",
+      "equity": 116432.23,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-03-28",
+      "equity": 116443.49,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-01",
+      "equity": 117299.49,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-02",
+      "equity": 117124.92,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-03",
+      "equity": 117192.49,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-04",
+      "equity": 116368.41,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-05",
+      "equity": 116738.21,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-08",
+      "equity": 117179.36,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-09",
+      "equity": 117507.86,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-10",
+      "equity": 117421.5,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-11",
+      "equity": 118035.35,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-12",
+      "equity": 117719.98,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-15",
+      "equity": 117181.23,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-16",
+      "equity": 117094.88,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-17",
+      "equity": 117295.74,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-18",
+      "equity": 117397.1,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-19",
+      "equity": 117036.68,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-22",
+      "equity": 117447.79,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-23",
+      "equity": 117819.47,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-24",
+      "equity": 117982.79,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-25",
+      "equity": 117395.23,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-26",
+      "equity": 120389.34,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-29",
+      "equity": 119300.57,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-04-30",
+      "equity": 118667.97,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-05-01",
+      "equity": 118870.7,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-05-02",
+      "equity": 119388.8,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-05-03",
+      "equity": 119505.19,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-05-06",
+      "equity": 119666.62,
+      "cash": 88111.11,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-05-07",
+      "equity": 120066.31,
+      "cash": 59367.35,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-05-08",
+      "equity": 119670.5,
+      "cash": 59367.35,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-05-09",
+      "equity": 119254.39,
+      "cash": 59367.35,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-05-10",
+      "equity": 119365.09,
+      "cash": 59367.35,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-05-13",
+      "equity": 119511.48,
+      "cash": 30866.4,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-05-14",
+      "equity": 120360.91,
+      "cash": 2207.46,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-05-15",
+      "equity": 122604.7,
+      "cash": 2207.46,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-05-16",
+      "equity": 122713.8,
+      "cash": 2207.46,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-05-17",
+      "equity": 122501.13,
+      "cash": 2207.46,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-05-20",
+      "equity": 123825.63,
+      "cash": 35619.16,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-05-21",
+      "equity": 124277.58,
+      "cash": 6023.7,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-05-22",
+      "equity": 124153.43,
+      "cash": 6023.7,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-05-23",
+      "equity": 126356.12,
+      "cash": 6023.7,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-05-24",
+      "equity": 127884.16,
+      "cash": 6023.7,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-05-28",
+      "equity": 130370.69,
+      "cash": 6023.7,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-05-29",
+      "equity": 130170.52,
+      "cash": 6023.7,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-05-30",
+      "equity": 127295.53,
+      "cash": 6023.7,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-05-31",
+      "equity": 126745.82,
+      "cash": 34274.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-03",
+      "equity": 128618.06,
+      "cash": 34274.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-04",
+      "equity": 129183.54,
+      "cash": 34274.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-05",
+      "equity": 132011.24,
+      "cash": 34274.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-06",
+      "equity": 132479.98,
+      "cash": 73360.04,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-06-07",
+      "equity": 132418.02,
+      "cash": 73360.04,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-06-10",
+      "equity": 132628.94,
+      "cash": 73360.04,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-06-11",
+      "equity": 132955.51,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-12",
+      "equity": 133803.42,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-13",
+      "equity": 133554.9,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-14",
+      "equity": 134026.6,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-17",
+      "equity": 134722.98,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-18",
+      "equity": 134420.77,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-20",
+      "equity": 134315.76,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-21",
+      "equity": 134792.76,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-24",
+      "equity": 134268.38,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-25",
+      "equity": 135601.17,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-26",
+      "equity": 135675.45,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-27",
+      "equity": 136078.7,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-06-28",
+      "equity": 135211.33,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-07-01",
+      "equity": 135606.12,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-07-02",
+      "equity": 136540.38,
+      "cash": 41563.56,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-07-03",
+      "equity": 136862.33,
+      "cash": 73204.03,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-07-05",
+      "equity": 137898.09,
+      "cash": 73204.03,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-07-08",
+      "equity": 137649.99,
+      "cash": 73204.03,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-07-09",
+      "equity": 137670.51,
+      "cash": 73204.03,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-07-10",
+      "equity": 138367.91,
+      "cash": 73204.03,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-07-11",
+      "equity": 137091.74,
+      "cash": 73204.03,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-07-12",
+      "equity": 137193.51,
+      "cash": 73204.03,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-07-15",
+      "equity": 137645.91,
+      "cash": 104012.69,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-07-16",
+      "equity": 137175.3,
+      "cash": 104012.69,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-07-17",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-07-18",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-07-19",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-07-22",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-07-23",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-07-24",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-07-25",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-07-26",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-07-29",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-07-30",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-07-31",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-08-01",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-08-02",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-08-05",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-08-06",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-08-07",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-08-08",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-08-09",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-08-12",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-08-13",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-08-14",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-08-15",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-08-16",
+      "equity": 136582.96,
+      "cash": 136582.96,
+      "active_positions": 0
+    },
+    {
+      "date": "2024-08-19",
+      "equity": 138067.97,
+      "cash": 103796.5,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-08-20",
+      "equity": 137342.99,
+      "cash": 103796.5,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-08-21",
+      "equity": 137672.53,
+      "cash": 103796.5,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-08-22",
+      "equity": 135920.47,
+      "cash": 70652.29,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-08-23",
+      "equity": 137740.56,
+      "cash": 70652.29,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-08-26",
+      "equity": 137022.85,
+      "cash": 70652.29,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-08-27",
+      "equity": 137631.52,
+      "cash": 70652.29,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-08-28",
+      "equity": 136698.44,
+      "cash": 70652.29,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-08-29",
+      "equity": 135063.97,
+      "cash": 70652.29,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-08-30",
+      "equity": 135418.37,
+      "cash": 70652.29,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-09-03",
+      "equity": 131517.8,
+      "cash": 99126.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-09-04",
+      "equity": 131238.64,
+      "cash": 99126.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-09-05",
+      "equity": 131461.1,
+      "cash": 99126.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-09-06",
+      "equity": 131234.28,
+      "cash": 99126.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-09-09",
+      "equity": 131247.36,
+      "cash": 99126.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-09-10",
+      "equity": 131131.04,
+      "cash": 99126.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-09-11",
+      "equity": 131501.81,
+      "cash": 99126.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-09-12",
+      "equity": 131517.8,
+      "cash": 99126.7,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-09-13",
+      "equity": 131809.41,
+      "cash": 67527.85,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-09-16",
+      "equity": 130966.46,
+      "cash": 67527.85,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-09-17",
+      "equity": 131317.31,
+      "cash": 67527.85,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-09-18",
+      "equity": 131562.55,
+      "cash": 67527.85,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-09-19",
+      "equity": 133336.26,
+      "cash": 67527.85,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-09-20",
+      "equity": 132985.24,
+      "cash": 67527.85,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-09-23",
+      "equity": 132603.19,
+      "cash": 67527.85,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-09-24",
+      "equity": 132412.22,
+      "cash": 67527.85,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-09-25",
+      "equity": 132484.83,
+      "cash": 67527.85,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-09-26",
+      "equity": 132592.72,
+      "cash": 67527.85,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-09-27",
+      "equity": 132388.01,
+      "cash": 67527.85,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-09-30",
+      "equity": 134134.67,
+      "cash": 35666.45,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-10-01",
+      "equity": 131083.71,
+      "cash": 3600.77,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-02",
+      "equity": 131184.54,
+      "cash": 3600.77,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-03",
+      "equity": 132055.85,
+      "cash": 3600.77,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-04",
+      "equity": 132970.93,
+      "cash": 3600.77,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-07",
+      "equity": 131856.95,
+      "cash": 34108.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-10-08",
+      "equity": 134240.6,
+      "cash": 2156.95,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-09",
+      "equity": 134464.87,
+      "cash": 2156.95,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-10",
+      "equity": 134958.97,
+      "cash": 2156.95,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-11",
+      "equity": 135154.4,
+      "cash": 2156.95,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-14",
+      "equity": 137173.66,
+      "cash": 2156.95,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-15",
+      "equity": 135644.67,
+      "cash": 2156.95,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-16",
+      "equity": 136536.17,
+      "cash": 2156.95,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-17",
+      "equity": 136492.27,
+      "cash": 2156.95,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-18",
+      "equity": 137413.64,
+      "cash": 2156.95,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-21",
+      "equity": 139235.95,
+      "cash": 2156.95,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-22",
+      "equity": 139300.62,
+      "cash": 2156.95,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-23",
+      "equity": 136725.23,
+      "cash": 2156.95,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-24",
+      "equity": 136961.39,
+      "cash": 35658.73,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-10-25",
+      "equity": 137741.57,
+      "cash": 35658.73,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-10-28",
+      "equity": 137616.31,
+      "cash": 2292.63,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-29",
+      "equity": 138749.4,
+      "cash": 2292.63,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-30",
+      "equity": 138797.42,
+      "cash": 2292.63,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-10-31",
+      "equity": 134911.93,
+      "cash": 2292.63,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-11-01",
+      "equity": 136030.58,
+      "cash": 2292.63,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-11-04",
+      "equity": 135649.96,
+      "cash": 2292.63,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-11-05",
+      "equity": 137584.67,
+      "cash": 2292.63,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-11-06",
+      "equity": 142109.28,
+      "cash": 2292.63,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-11-07",
+      "equity": 144587.78,
+      "cash": 2292.63,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-11-08",
+      "equity": 143977.32,
+      "cash": 2292.63,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-11-11",
+      "equity": 143733.53,
+      "cash": 2292.63,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-11-12",
+      "equity": 144625.29,
+      "cash": 2292.63,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-11-13",
+      "equity": 143530.19,
+      "cash": 2292.63,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-11-14",
+      "equity": 142578.39,
+      "cash": 2292.63,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-11-15",
+      "equity": 139222.83,
+      "cash": 35010.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-11-18",
+      "equity": 139095.46,
+      "cash": 35010.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-11-19",
+      "equity": 141292.05,
+      "cash": 35010.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-11-20",
+      "equity": 140982.43,
+      "cash": 35010.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-11-21",
+      "equity": 141490.85,
+      "cash": 35010.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-11-22",
+      "equity": 140377.8,
+      "cash": 35010.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-11-25",
+      "equity": 138948.53,
+      "cash": 35010.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-11-26",
+      "equity": 139547.31,
+      "cash": 35010.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-11-27",
+      "equity": 138752.0,
+      "cash": 35010.47,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-11-29",
+      "equity": 140375.4,
+      "cash": 1589.04,
+      "active_positions": 4
+    },
+    {
+      "date": "2024-12-02",
+      "equity": 141204.7,
+      "cash": 38870.46,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-12-03",
+      "equity": 141761.3,
+      "cash": 38870.46,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-12-04",
+      "equity": 142449.85,
+      "cash": 38870.46,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-12-05",
+      "equity": 142301.15,
+      "cash": 38870.46,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-12-06",
+      "equity": 142649.45,
+      "cash": 38870.46,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-12-09",
+      "equity": 142756.14,
+      "cash": 38870.46,
+      "active_positions": 3
+    },
+    {
+      "date": "2024-12-10",
+      "equity": 142653.3,
+      "cash": 72588.16,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-12-11",
+      "equity": 143094.67,
+      "cash": 72588.16,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-12-12",
+      "equity": 143074.98,
+      "cash": 72588.16,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-12-13",
+      "equity": 143368.75,
+      "cash": 72588.16,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-12-16",
+      "equity": 144293.69,
+      "cash": 72588.16,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-12-17",
+      "equity": 144482.21,
+      "cash": 72588.16,
+      "active_positions": 2
+    },
+    {
+      "date": "2024-12-18",
+      "equity": 142447.28,
+      "cash": 107166.04,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-12-19",
+      "equity": 142694.76,
+      "cash": 107166.04,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-12-20",
+      "equity": 143363.27,
+      "cash": 107166.04,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-12-23",
+      "equity": 143474.21,
+      "cash": 107166.04,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-12-24",
+      "equity": 143890.95,
+      "cash": 107166.04,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-12-26",
+      "equity": 144007.58,
+      "cash": 107166.04,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-12-27",
+      "equity": 143519.72,
+      "cash": 107166.04,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-12-30",
+      "equity": 143037.54,
+      "cash": 107166.04,
+      "active_positions": 1
+    },
+    {
+      "date": "2024-12-31",
+      "equity": 142784.37,
+      "cash": 107166.04,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-01-02",
+      "equity": 142332.76,
+      "cash": 142332.76,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-01-03",
+      "equity": 142332.76,
+      "cash": 142332.76,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-01-06",
+      "equity": 142332.76,
+      "cash": 142332.76,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-01-07",
+      "equity": 139432.95,
+      "cash": 108166.07,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-01-08",
+      "equity": 139426.26,
+      "cash": 108166.07,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-01-10",
+      "equity": 138559.57,
+      "cash": 138559.57,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-01-13",
+      "equity": 138559.57,
+      "cash": 138559.57,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-01-14",
+      "equity": 138559.57,
+      "cash": 138559.57,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-01-15",
+      "equity": 138559.57,
+      "cash": 138559.57,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-01-16",
+      "equity": 138559.57,
+      "cash": 138559.57,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-01-17",
+      "equity": 138559.57,
+      "cash": 138559.57,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-01-21",
+      "equity": 138559.57,
+      "cash": 138559.57,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-01-22",
+      "equity": 138524.83,
+      "cash": 38776.73,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-01-23",
+      "equity": 139042.48,
+      "cash": 5578.98,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-01-24",
+      "equity": 138929.39,
+      "cash": 5578.98,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-01-27",
+      "equity": 135374.21,
+      "cash": 5578.98,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-01-28",
+      "equity": 137665.16,
+      "cash": 5578.98,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-01-29",
+      "equity": 137107.84,
+      "cash": 5578.98,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-01-30",
+      "equity": 136545.72,
+      "cash": 36987.97,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-01-31",
+      "equity": 136847.35,
+      "cash": 36987.97,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-02-03",
+      "equity": 135896.99,
+      "cash": 36987.97,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-02-04",
+      "equity": 137376.05,
+      "cash": 36987.97,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-02-05",
+      "equity": 135076.78,
+      "cash": 68865.41,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-02-06",
+      "equity": 135364.59,
+      "cash": 68865.41,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-02-07",
+      "equity": 134640.88,
+      "cash": 68865.41,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-02-10",
+      "equity": 135261.98,
+      "cash": 68865.41,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-02-11",
+      "equity": 135208.13,
+      "cash": 68865.41,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-02-12",
+      "equity": 135120.62,
+      "cash": 68865.41,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-02-13",
+      "equity": 135947.05,
+      "cash": 68865.41,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-02-14",
+      "equity": 136516.69,
+      "cash": 36227.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-02-18",
+      "equity": 136673.88,
+      "cash": 36227.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-02-19",
+      "equity": 136816.35,
+      "cash": 36227.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-02-20",
+      "equity": 136662.53,
+      "cash": 36227.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-02-21",
+      "equity": 135352.18,
+      "cash": 36227.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-02-24",
+      "equity": 135022.21,
+      "cash": 36227.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-02-25",
+      "equity": 134086.52,
+      "cash": 100688.35,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-02-26",
+      "equity": 133183.43,
+      "cash": 100688.35,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-02-27",
+      "equity": 132769.74,
+      "cash": 100688.35,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-02-28",
+      "equity": 133383.52,
+      "cash": 100688.35,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-03-03",
+      "equity": 132868.43,
+      "cash": 100688.35,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-03-04",
+      "equity": 132584.52,
+      "cash": 100688.35,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-03-05",
+      "equity": 132558.84,
+      "cash": 100688.35,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-03-06",
+      "equity": 132503.41,
+      "cash": 100688.35,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-03-07",
+      "equity": 133009.03,
+      "cash": 100688.35,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-03-10",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-11",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-12",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-13",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-14",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-17",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-18",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-19",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-20",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-21",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-24",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-25",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-26",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-27",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-28",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-03-31",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-01",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-02",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-03",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-04",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-07",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-08",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-09",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-10",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-11",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-14",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-15",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-16",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-17",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-21",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-22",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-23",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-24",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-25",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-28",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-29",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-04-30",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-01",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-02",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-05",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-06",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-07",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-08",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-09",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-12",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-13",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-14",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-15",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-16",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-19",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-20",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-21",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-22",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-23",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-27",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-28",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-29",
+      "equity": 131431.82,
+      "cash": 131431.82,
+      "active_positions": 0
+    },
+    {
+      "date": "2025-05-30",
+      "equity": 131453.64,
+      "cash": 99881.87,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-06-02",
+      "equity": 131564.05,
+      "cash": 99881.87,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-06-03",
+      "equity": 131632.63,
+      "cash": 99881.87,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-06-04",
+      "equity": 131694.36,
+      "cash": 99881.87,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-06-05",
+      "equity": 131955.65,
+      "cash": 99881.87,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-06-06",
+      "equity": 132140.81,
+      "cash": 99881.87,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-06-09",
+      "equity": 132303.35,
+      "cash": 99881.87,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-06-10",
+      "equity": 132177.85,
+      "cash": 99881.87,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-06-11",
+      "equity": 132082.31,
+      "cash": 68167.66,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-06-12",
+      "equity": 132584.91,
+      "cash": 68167.66,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-06-13",
+      "equity": 131920.33,
+      "cash": 68167.66,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-06-16",
+      "equity": 132640.7,
+      "cash": 68167.66,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-06-17",
+      "equity": 132257.0,
+      "cash": 68167.66,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-06-18",
+      "equity": 132402.54,
+      "cash": 68167.66,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-06-20",
+      "equity": 132079.98,
+      "cash": 68167.66,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-06-23",
+      "equity": 133339.66,
+      "cash": 36440.67,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-06-24",
+      "equity": 135040.93,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-06-25",
+      "equity": 136715.07,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-06-26",
+      "equity": 137780.98,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-06-27",
+      "equity": 138557.47,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-06-30",
+      "equity": 139078.54,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-01",
+      "equity": 137381.37,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-02",
+      "equity": 138569.17,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-03",
+      "equity": 140147.13,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-07",
+      "equity": 139329.23,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-08",
+      "equity": 139645.63,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-09",
+      "equity": 141188.62,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-10",
+      "equity": 141367.2,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-11",
+      "equity": 141484.61,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-14",
+      "equity": 141457.37,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-15",
+      "equity": 143012.53,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-16",
+      "equity": 143292.4,
+      "cash": 4235.44,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-17",
+      "equity": 144702.29,
+      "cash": 42885.85,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-07-18",
+      "equity": 144261.84,
+      "cash": 8069.71,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-21",
+      "equity": 144291.88,
+      "cash": 8069.71,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-22",
+      "equity": 142923.63,
+      "cash": 8069.71,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-23",
+      "equity": 144152.69,
+      "cash": 8069.71,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-24",
+      "equity": 145171.64,
+      "cash": 8069.71,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-25",
+      "equity": 145540.91,
+      "cash": 8069.71,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-28",
+      "equity": 146205.45,
+      "cash": 8069.71,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-29",
+      "equity": 145820.2,
+      "cash": 8069.71,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-30",
+      "equity": 146621.94,
+      "cash": 8069.71,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-07-31",
+      "equity": 148889.44,
+      "cash": 46121.07,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-08-01",
+      "equity": 146840.87,
+      "cash": 10724.03,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-08-04",
+      "equity": 150313.71,
+      "cash": 10724.03,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-08-05",
+      "equity": 149498.54,
+      "cash": 10724.03,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-08-06",
+      "equity": 150670.45,
+      "cash": 10724.03,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-08-07",
+      "equity": 151106.93,
+      "cash": 10724.03,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-08-08",
+      "equity": 152987.62,
+      "cash": 10724.03,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-08-11",
+      "equity": 152612.99,
+      "cash": 10724.03,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-08-12",
+      "equity": 154058.29,
+      "cash": 10724.03,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-08-13",
+      "equity": 153619.82,
+      "cash": 10724.03,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-08-14",
+      "equity": 153841.86,
+      "cash": 45049.96,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-08-15",
+      "equity": 153443.86,
+      "cash": 8073.09,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-08-18",
+      "equity": 153659.47,
+      "cash": 8073.09,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-08-19",
+      "equity": 151337.11,
+      "cash": 8073.09,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-08-20",
+      "equity": 149214.13,
+      "cash": 77934.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-08-21",
+      "equity": 149158.27,
+      "cash": 77934.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-08-22",
+      "equity": 150864.4,
+      "cash": 77934.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-08-25",
+      "equity": 151162.25,
+      "cash": 77934.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-08-26",
+      "equity": 151028.85,
+      "cash": 112267.73,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-08-27",
+      "equity": 151081.89,
+      "cash": 39888.76,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-08-28",
+      "equity": 151704.64,
+      "cash": 39888.76,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-08-29",
+      "equity": 150240.91,
+      "cash": 3640.92,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-02",
+      "equity": 148026.91,
+      "cash": 36902.41,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-09-03",
+      "equity": 151253.14,
+      "cash": 79202.37,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-09-04",
+      "equity": 152450.79,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-05",
+      "equity": 152810.72,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-08",
+      "equity": 152682.84,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-09",
+      "equity": 153217.4,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-10",
+      "equity": 152111.12,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-11",
+      "equity": 153311.4,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-12",
+      "equity": 154144.76,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-15",
+      "equity": 156768.27,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-16",
+      "equity": 156835.25,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-17",
+      "equity": 156584.85,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-18",
+      "equity": 157319.55,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-19",
+      "equity": 159343.28,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-22",
+      "equity": 161007.81,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-23",
+      "equity": 160162.32,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-24",
+      "equity": 158873.18,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-25",
+      "equity": 159020.03,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-26",
+      "equity": 159290.12,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-29",
+      "equity": 159018.16,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-09-30",
+      "equity": 159142.46,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-10-01",
+      "equity": 159861.54,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-10-02",
+      "equity": 160442.12,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-10-03",
+      "equity": 160362.33,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-10-06",
+      "equity": 161384.5,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-10-07",
+      "equity": 160271.63,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-10-08",
+      "equity": 160993.61,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-10-09",
+      "equity": 159736.3,
+      "cash": 6547.76,
+      "active_positions": 4
+    },
+    {
+      "date": "2025-10-10",
+      "equity": 155590.39,
+      "cash": 118250.21,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-10-13",
+      "equity": 155954.25,
+      "cash": 118250.21,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-10-14",
+      "equity": 155970.99,
+      "cash": 118250.21,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-10-15",
+      "equity": 156210.01,
+      "cash": 118250.21,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-10-16",
+      "equity": 155922.28,
+      "cash": 118250.21,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-10-17",
+      "equity": 156659.12,
+      "cash": 118250.21,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-10-20",
+      "equity": 158173.92,
+      "cash": 118250.21,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-10-21",
+      "equity": 157590.78,
+      "cash": 80294.03,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-10-22",
+      "equity": 157116.25,
+      "cash": 80294.03,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-10-23",
+      "equity": 157495.23,
+      "cash": 80294.03,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-10-24",
+      "equity": 159006.96,
+      "cash": 80294.03,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-10-27",
+      "equity": 161311.04,
+      "cash": 80294.03,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-10-28",
+      "equity": 160486.63,
+      "cash": 41550.05,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-10-29",
+      "equity": 161613.74,
+      "cash": 41550.05,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-10-30",
+      "equity": 161802.08,
+      "cash": 78572.75,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-10-31",
+      "equity": 162580.41,
+      "cash": 120712.5,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-11-03",
+      "equity": 162572.05,
+      "cash": 42587.53,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-11-04",
+      "equity": 161333.66,
+      "cash": 42587.53,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-11-05",
+      "equity": 162489.33,
+      "cash": 42587.53,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-11-06",
+      "equity": 162087.56,
+      "cash": 42587.53,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-11-07",
+      "equity": 160645.92,
+      "cash": 80375.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-11-10",
+      "equity": 162500.26,
+      "cash": 80375.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-11-11",
+      "equity": 163521.35,
+      "cash": 80375.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-11-12",
+      "equity": 162579.23,
+      "cash": 80375.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-11-13",
+      "equity": 161292.1,
+      "cash": 80375.74,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-11-14",
+      "equity": 160119.7,
+      "cash": 120759.16,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-11-17",
+      "equity": 159404.47,
+      "cash": 120759.16,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-11-18",
+      "equity": 158890.22,
+      "cash": 82406.69,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-11-19",
+      "equity": 160187.49,
+      "cash": 82406.69,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-11-20",
+      "equity": 159406.47,
+      "cash": 82406.69,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-11-21",
+      "equity": 161522.67,
+      "cash": 82406.69,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-11-24",
+      "equity": 164681.24,
+      "cash": 82406.69,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-11-25",
+      "equity": 165479.88,
+      "cash": 82406.69,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-11-26",
+      "equity": 165099.13,
+      "cash": 82406.69,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-11-28",
+      "equity": 165317.57,
+      "cash": 82406.69,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-12-01",
+      "equity": 165227.5,
+      "cash": 82406.69,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-12-02",
+      "equity": 165796.44,
+      "cash": 82406.69,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-12-03",
+      "equity": 166010.16,
+      "cash": 82406.69,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-12-04",
+      "equity": 165244.11,
+      "cash": 82406.69,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-12-05",
+      "equity": 165452.55,
+      "cash": 82406.69,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-12-08",
+      "equity": 164147.66,
+      "cash": 42744.97,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-12-09",
+      "equity": 164458.57,
+      "cash": 42744.97,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-12-10",
+      "equity": 165368.16,
+      "cash": 42744.97,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-12-11",
+      "equity": 164315.87,
+      "cash": 42744.97,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-12-12",
+      "equity": 163506.0,
+      "cash": 42744.97,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-12-15",
+      "equity": 162701.48,
+      "cash": 42744.97,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-12-16",
+      "equity": 162446.59,
+      "cash": 42744.97,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-12-17",
+      "equity": 160238.07,
+      "cash": 82202.78,
+      "active_positions": 2
+    },
+    {
+      "date": "2025-12-18",
+      "equity": 160199.44,
+      "cash": 121149.66,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-12-19",
+      "equity": 160553.36,
+      "cash": 121149.66,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-12-22",
+      "equity": 160798.84,
+      "cash": 121149.66,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-12-23",
+      "equity": 160980.06,
+      "cash": 121149.66,
+      "active_positions": 1
+    },
+    {
+      "date": "2025-12-24",
+      "equity": 161324.2,
+      "cash": 43864.05,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-12-26",
+      "equity": 161712.16,
+      "cash": 43864.05,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-12-29",
+      "equity": 160907.61,
+      "cash": 43864.05,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-12-30",
+      "equity": 160629.86,
+      "cash": 43864.05,
+      "active_positions": 3
+    },
+    {
+      "date": "2025-12-31",
+      "equity": 159803.61,
+      "cash": 43864.05,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-01-02",
+      "equity": 160284.95,
+      "cash": 43864.05,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-01-05",
+      "equity": 160700.74,
+      "cash": 43864.05,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-01-06",
+      "equity": 161093.84,
+      "cash": 43864.05,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-01-07",
+      "equity": 161386.21,
+      "cash": 43864.05,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-01-08",
+      "equity": 159883.28,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-09",
+      "equity": 160862.08,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-12",
+      "equity": 161360.8,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-13",
+      "equity": 161884.71,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-14",
+      "equity": 160708.04,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-15",
+      "equity": 161398.86,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-16",
+      "equity": 160837.56,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-20",
+      "equity": 156585.43,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-21",
+      "equity": 159377.54,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-22",
+      "equity": 160429.27,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-23",
+      "equity": 160839.95,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-26",
+      "equity": 161592.98,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-27",
+      "equity": 162677.7,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-28",
+      "equity": 163591.52,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-29",
+      "equity": 163743.15,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-01-30",
+      "equity": 162841.02,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-02-02",
+      "equity": 162840.26,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-02-03",
+      "equity": 160351.7,
+      "cash": 5148.93,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-02-04",
+      "equity": 157161.91,
+      "cash": 78267.31,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-02-05",
+      "equity": 153869.95,
+      "cash": 77894.1,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-02-06",
+      "equity": 154916.91,
+      "cash": 77894.1,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-02-09",
+      "equity": 154677.83,
+      "cash": 77894.1,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-02-10",
+      "equity": 153869.63,
+      "cash": 40741.46,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-02-11",
+      "equity": 154367.87,
+      "cash": 80775.41,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-02-12",
+      "equity": 151929.02,
+      "cash": 80775.41,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-02-13",
+      "equity": 150732.57,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-02-17",
+      "equity": 151151.6,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-02-18",
+      "equity": 151735.51,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-02-19",
+      "equity": 151720.0,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-02-20",
+      "equity": 152092.47,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-02-23",
+      "equity": 152428.08,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-02-24",
+      "equity": 152680.28,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-02-25",
+      "equity": 153205.99,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-02-26",
+      "equity": 151136.07,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-02-27",
+      "equity": 149642.32,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-02",
+      "equity": 150668.55,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-03",
+      "equity": 150197.14,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-04",
+      "equity": 150777.18,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-05",
+      "equity": 150835.38,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-06",
+      "equity": 149764.54,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-09",
+      "equity": 150701.53,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-10",
+      "equity": 151112.8,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-11",
+      "equity": 151359.18,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-12",
+      "equity": 150798.51,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-13",
+      "equity": 150237.83,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-16",
+      "equity": 150814.03,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-17",
+      "equity": 150563.76,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-18",
+      "equity": 150266.93,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-19",
+      "equity": 149909.96,
+      "cash": 115268.45,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-03-20",
+      "equity": 149089.98,
+      "cash": 149089.98,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-03-23",
+      "equity": 149089.98,
+      "cash": 149089.98,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-03-24",
+      "equity": 149089.98,
+      "cash": 149089.98,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-03-25",
+      "equity": 149089.98,
+      "cash": 149089.98,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-03-26",
+      "equity": 149089.98,
+      "cash": 149089.98,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-03-27",
+      "equity": 149089.98,
+      "cash": 149089.98,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-03-30",
+      "equity": 149089.98,
+      "cash": 149089.98,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-03-31",
+      "equity": 149089.98,
+      "cash": 149089.98,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-04-01",
+      "equity": 149089.98,
+      "cash": 149089.98,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-04-02",
+      "equity": 149089.98,
+      "cash": 149089.98,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-04-06",
+      "equity": 149089.98,
+      "cash": 149089.98,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-04-07",
+      "equity": 149089.98,
+      "cash": 149089.98,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-04-08",
+      "equity": 149089.98,
+      "cash": 149089.98,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-04-09",
+      "equity": 149357.02,
+      "cash": 113301.23,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-04-10",
+      "equity": 149215.51,
+      "cash": 113301.23,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-04-13",
+      "equity": 151155.8,
+      "cash": 5852.72,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-04-14",
+      "equity": 154954.25,
+      "cash": 5852.72,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-04-15",
+      "equity": 156691.22,
+      "cash": 5852.72,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-04-16",
+      "equity": 156737.8,
+      "cash": 5852.72,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-04-17",
+      "equity": 158959.39,
+      "cash": 5852.72,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-04-20",
+      "equity": 158354.23,
+      "cash": 5852.72,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-04-21",
+      "equity": 156964.44,
+      "cash": 5852.72,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-04-22",
+      "equity": 159274.13,
+      "cash": 5852.72,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-04-23",
+      "equity": 158312.68,
+      "cash": 5852.72,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-04-24",
+      "equity": 161618.59,
+      "cash": 5852.72,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-04-27",
+      "equity": 163981.16,
+      "cash": 5852.72,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-04-28",
+      "equity": 162679.78,
+      "cash": 5852.72,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-04-29",
+      "equity": 162173.97,
+      "cash": 5852.72,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-04-30",
+      "equity": 164981.36,
+      "cash": 44235.78,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-01",
+      "equity": 165717.51,
+      "cash": 4665.61,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-05-04",
+      "equity": 165128.15,
+      "cash": 48423.09,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-05",
+      "equity": 166987.38,
+      "cash": 48423.09,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-06",
+      "equity": 168822.64,
+      "cash": 48423.09,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-07",
+      "equity": 169341.83,
+      "cash": 48730.03,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-08",
+      "equity": 171215.49,
+      "cash": 48730.03,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-11",
+      "equity": 172077.68,
+      "cash": 48730.03,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-12",
+      "equity": 172580.42,
+      "cash": 48730.03,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-13",
+      "equity": 174360.01,
+      "cash": 48730.03,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-14",
+      "equity": 176506.38,
+      "cash": 48730.03,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-15",
+      "equity": 174287.79,
+      "cash": 48730.03,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-18",
+      "equity": 173336.71,
+      "cash": 48730.03,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-19",
+      "equity": 172904.04,
+      "cash": 48730.03,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-20",
+      "equity": 174324.02,
+      "cash": 48730.03,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-21",
+      "equity": 174019.18,
+      "cash": 48730.03,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-05-22",
+      "equity": 173813.18,
+      "cash": 90585.95,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-05-26",
+      "equity": 174005.16,
+      "cash": 90585.95,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-05-27",
+      "equity": 174355.96,
+      "cash": 90585.95,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-05-28",
+      "equity": 174810.31,
+      "cash": 90585.95,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-05-29",
+      "equity": 174832.81,
+      "cash": 130541.79,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-06-01",
+      "equity": 174163.62,
+      "cash": 88656.31,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-06-02",
+      "equity": 175664.89,
+      "cash": 46829.59,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-06-03",
+      "equity": 174558.61,
+      "cash": 46829.59,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-06-04",
+      "equity": 174651.54,
+      "cash": 46829.59,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-06-05",
+      "equity": 171466.62,
+      "cash": 127845.51,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-06-08",
+      "equity": 170643.43,
+      "cash": 127845.51,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-06-09",
+      "equity": 169922.79,
+      "cash": 169922.79,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-06-10",
+      "equity": 169922.79,
+      "cash": 169922.79,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-06-11",
+      "equity": 169922.79,
+      "cash": 169922.79,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-06-12",
+      "equity": 169922.79,
+      "cash": 169922.79,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-06-15",
+      "equity": 169922.79,
+      "cash": 169922.79,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-06-16",
+      "equity": 169666.28,
+      "cash": 129133.16,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-06-17",
+      "equity": 169160.12,
+      "cash": 129133.16,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-06-18",
+      "equity": 169576.27,
+      "cash": 129133.16,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-06-22",
+      "equity": 169449.0,
+      "cash": 129133.16,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-06-23",
+      "equity": 168863.53,
+      "cash": 129133.16,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-06-24",
+      "equity": 168845.12,
+      "cash": 129133.16,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-06-25",
+      "equity": 168902.53,
+      "cash": 129133.16,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-06-26",
+      "equity": 168193.8,
+      "cash": 168193.8,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-06-29",
+      "equity": 168193.8,
+      "cash": 168193.8,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-06-30",
+      "equity": 168193.8,
+      "cash": 168193.8,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-07-01",
+      "equity": 168193.8,
+      "cash": 168193.8,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-07-02",
+      "equity": 168193.8,
+      "cash": 168193.8,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-07-06",
+      "equity": 168193.8,
+      "cash": 168193.8,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-07-07",
+      "equity": 168193.8,
+      "cash": 168193.8,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-07-08",
+      "equity": 168287.16,
+      "cash": 127819.21,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-07-09",
+      "equity": 169344.27,
+      "cash": 87396.8,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-07-10",
+      "equity": 169403.08,
+      "cash": 87396.8,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-07-13",
+      "equity": 168342.94,
+      "cash": 46711.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-07-14",
+      "equity": 169780.97,
+      "cash": 46711.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-07-15",
+      "equity": 171723.56,
+      "cash": 46711.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-07-16",
+      "equity": 171256.52,
+      "cash": 46711.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-07-17",
+      "equity": 170020.71,
+      "cash": 46711.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-07-20",
+      "equity": 169117.06,
+      "cash": 46711.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-07-21",
+      "equity": 170384.51,
+      "cash": 46711.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-07-22",
+      "equity": 171026.58,
+      "cash": 46711.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-07-23",
+      "equity": 169331.83,
+      "cash": 46711.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-07-24",
+      "equity": 170476.04,
+      "cash": 46711.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-07-27",
+      "equity": 168976.83,
+      "cash": 46711.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-07-28",
+      "equity": 169582.78,
+      "cash": 46711.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-07-29",
+      "equity": 167353.28,
+      "cash": 46711.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-07-30",
+      "equity": 168378.68,
+      "cash": 46711.17,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-07-31",
+      "equity": 166030.9,
+      "cash": 86336.03,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-08-03",
+      "equity": 167756.87,
+      "cash": 86336.03,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-08-04",
+      "equity": 170540.55,
+      "cash": 45809.67,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-08-05",
+      "equity": 169663.81,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-06",
+      "equity": 168886.6,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-07",
+      "equity": 170208.38,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-10",
+      "equity": 169177.36,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-11",
+      "equity": 167386.76,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-12",
+      "equity": 169046.65,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-13",
+      "equity": 170361.87,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-14",
+      "equity": 170143.44,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-17",
+      "equity": 169637.66,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-18",
+      "equity": 167645.12,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-19",
+      "equity": 167283.28,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-20",
+      "equity": 166055.5,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-21",
+      "equity": 166408.96,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-24",
+      "equity": 165021.22,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-25",
+      "equity": 166174.19,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-26",
+      "equity": 165013.99,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-27",
+      "equity": 169264.27,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-28",
+      "equity": 167522.67,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-08-31",
+      "equity": 167250.04,
+      "cash": 4432.36,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-09-01",
+      "equity": 165399.21,
+      "cash": 41360.85,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-09-02",
+      "equity": 166772.65,
+      "cash": 1592.57,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-09-03",
+      "equity": 168870.24,
+      "cash": 1592.57,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-09-04",
+      "equity": 168152.47,
+      "cash": 1592.57,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-09-08",
+      "equity": 166530.07,
+      "cash": 1592.57,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-09-09",
+      "equity": 165682.5,
+      "cash": 42954.48,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-09-10",
+      "equity": 165626.39,
+      "cash": 42954.48,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-09-11",
+      "equity": 166658.14,
+      "cash": 42954.48,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-09-14",
+      "equity": 164972.62,
+      "cash": 84100.67,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-09-15",
+      "equity": 164496.9,
+      "cash": 84100.67,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-09-16",
+      "equity": 164637.23,
+      "cash": 84100.67,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-09-17",
+      "equity": 165889.88,
+      "cash": 84100.67,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-09-18",
+      "equity": 166042.02,
+      "cash": 84100.67,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-09-21",
+      "equity": 167572.33,
+      "cash": 84100.67,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-09-22",
+      "equity": 167249.25,
+      "cash": 43848.11,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-09-23",
+      "equity": 164775.32,
+      "cash": 3703.25,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-09-24",
+      "equity": 165112.09,
+      "cash": 3703.25,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-09-25",
+      "equity": 166323.93,
+      "cash": 3703.25,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-09-28",
+      "equity": 165115.51,
+      "cash": 3703.25,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-09-29",
+      "equity": 163822.08,
+      "cash": 3703.25,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-09-30",
+      "equity": 164640.96,
+      "cash": 3703.25,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-10-01",
+      "equity": 163855.29,
+      "cash": 3703.25,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-10-02",
+      "equity": 165580.19,
+      "cash": 3703.25,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-10-05",
+      "equity": 166463.68,
+      "cash": 3703.25,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-10-06",
+      "equity": 167108.08,
+      "cash": 3703.25,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-10-07",
+      "equity": 167557.53,
+      "cash": 46858.62,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-10-08",
+      "equity": 167019.09,
+      "cash": 6590.52,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-10-09",
+      "equity": 168125.77,
+      "cash": 6590.52,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-10-12",
+      "equity": 169208.81,
+      "cash": 6590.52,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-10-13",
+      "equity": 169534.52,
+      "cash": 6590.52,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-10-14",
+      "equity": 167871.56,
+      "cash": 6590.52,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-10-15",
+      "equity": 168482.95,
+      "cash": 6590.52,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-10-16",
+      "equity": 166457.39,
+      "cash": 6590.52,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-10-19",
+      "equity": 167305.11,
+      "cash": 6590.52,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-10-20",
+      "equity": 166456.35,
+      "cash": 6590.52,
+      "active_positions": 4
+    },
+    {
+      "date": "2026-10-21",
+      "equity": 166263.56,
+      "cash": 43830.91,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-10-22",
+      "equity": 165402.35,
+      "cash": 43830.91,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-10-23",
+      "equity": 165396.15,
+      "cash": 43830.91,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-10-26",
+      "equity": 165826.49,
+      "cash": 43830.91,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-10-27",
+      "equity": 166340.58,
+      "cash": 43830.91,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-10-28",
+      "equity": 166056.27,
+      "cash": 43830.91,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-10-29",
+      "equity": 166454.68,
+      "cash": 43830.91,
+      "active_positions": 3
+    },
+    {
+      "date": "2026-10-30",
+      "equity": 164690.56,
+      "cash": 83150.96,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-11-02",
+      "equity": 162808.37,
+      "cash": 121675.83,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-11-03",
+      "equity": 162027.83,
+      "cash": 121675.83,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-11-04",
+      "equity": 164139.1,
+      "cash": 164139.1,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-11-05",
+      "equity": 161653.74,
+      "cash": 85336.57,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-11-06",
+      "equity": 161076.01,
+      "cash": 85336.57,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-11-09",
+      "equity": 163035.45,
+      "cash": 85336.57,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-11-10",
+      "equity": 161940.07,
+      "cash": 85336.57,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-11-11",
+      "equity": 161878.69,
+      "cash": 85336.57,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-11-12",
+      "equity": 161957.93,
+      "cash": 85336.57,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-11-13",
+      "equity": 162175.13,
+      "cash": 85336.57,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-11-16",
+      "equity": 161368.64,
+      "cash": 85336.57,
+      "active_positions": 2
+    },
+    {
+      "date": "2026-11-17",
+      "equity": 160571.64,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-11-18",
+      "equity": 160631.77,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-11-19",
+      "equity": 160271.01,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-11-20",
+      "equity": 159530.58,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-11-23",
+      "equity": 160256.54,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-11-24",
+      "equity": 160812.15,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-11-25",
+      "equity": 160980.28,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-11-27",
+      "equity": 161309.86,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-11-30",
+      "equity": 160804.35,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-12-01",
+      "equity": 160491.48,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 160464.75,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-12-03",
+      "equity": 160008.24,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 159899.12,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-12-07",
+      "equity": 160298.85,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-12-08",
+      "equity": 160809.92,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-12-09",
+      "equity": 160611.73,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-12-10",
+      "equity": 159404.76,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 159095.22,
+      "cash": 121388.49,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-12-14",
+      "equity": 158295.68,
+      "cash": 158295.68,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-12-15",
+      "equity": 158295.68,
+      "cash": 158295.68,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-12-16",
+      "equity": 158295.68,
+      "cash": 158295.68,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-12-17",
+      "equity": 158295.68,
+      "cash": 158295.68,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 158295.68,
+      "cash": 158295.68,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-12-21",
+      "equity": 158295.68,
+      "cash": 158295.68,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-12-22",
+      "equity": 158295.68,
+      "cash": 158295.68,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-12-23",
+      "equity": 158295.68,
+      "cash": 158295.68,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 158295.68,
+      "cash": 158295.68,
+      "active_positions": 0
+    },
+    {
+      "date": "2026-12-28",
+      "equity": 158373.75,
+      "cash": 120297.12,
+      "active_positions": 1
+    },
+    {
+      "date": "2026-12-29",
+      "equity": 158206.36,
+      "cash": 158206.36,
+      "active_positions": 0
+    }
+  ],
+  "trades": [
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2022-02-03",
+      "exit_date": "2022-02-18",
+      "entry_price": 144.2929,
+      "exit_price": 129.8062,
+      "shares": 166.3283,
+      "net_pnl": -2418.68,
+      "net_return_pct": -10.0758,
+      "hold_days": 12,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6556
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2022-02-09",
+      "exit_date": "2022-02-23",
+      "entry_price": 172.1391,
+      "exit_price": 158.3718,
+      "shares": 138.3103,
+      "net_pnl": -1913.3,
+      "net_return_pct": -8.0346,
+      "hold_days": 10,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5203
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2022-03-21",
+      "exit_date": "2022-04-06",
+      "entry_price": 26.3695,
+      "exit_price": 23.9282,
+      "shares": 870.7139,
+      "net_pnl": -2134.44,
+      "net_return_pct": -9.2943,
+      "hold_days": 13,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.7492
+    },
+    {
+      "symbol": "MSFT",
+      "entry_date": "2022-03-21",
+      "exit_date": "2022-04-11",
+      "entry_price": 287.5604,
+      "exit_price": 274.0401,
+      "shares": 79.8452,
+      "net_pnl": -1088.5,
+      "net_return_pct": -4.7398,
+      "hold_days": 16,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.7442
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2022-03-23",
+      "exit_date": "2022-04-11",
+      "entry_price": 137.3578,
+      "exit_price": 128.546,
+      "shares": 166.9458,
+      "net_pnl": -1479.98,
+      "net_return_pct": -6.4527,
+      "hold_days": 14,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.7566
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2022-03-21",
+      "exit_date": "2022-04-22",
+      "entry_price": 417.197,
+      "exit_price": 405.0989,
+      "shares": 55.0347,
+      "net_pnl": -674.86,
+      "net_return_pct": -2.9387,
+      "hold_days": 24,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6947
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2023-01-18",
+      "exit_date": "2023-02-22",
+      "entry_price": 379.5348,
+      "exit_price": 377.3989,
+      "shares": 57.0953,
+      "net_pnl": -130.59,
+      "net_return_pct": -0.6025,
+      "hold_days": 25,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.7537
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2023-01-23",
+      "exit_date": "2023-02-22",
+      "entry_price": 17.9841,
+      "exit_price": 20.4339,
+      "shares": 1203.0756,
+      "net_pnl": 2938.11,
+      "net_return_pct": 13.5769,
+      "hold_days": 22,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6471
+    },
+    {
+      "symbol": "QQQ",
+      "entry_date": "2023-03-21",
+      "exit_date": "2023-05-23",
+      "entry_price": 301.5509,
+      "exit_price": 326.1172,
+      "shares": 74.0952,
+      "net_pnl": 1810.94,
+      "net_return_pct": 8.1034,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.5031
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2023-04-05",
+      "exit_date": "2023-05-25",
+      "entry_price": 26.7148,
+      "exit_price": 38.3207,
+      "shares": 850.7208,
+      "net_pnl": 9862.31,
+      "net_return_pct": 43.3863,
+      "hold_days": 36,
+      "exit_reason": "TAKE_PROFIT",
+      "signal_prob": 0.5209
+    },
+    {
+      "symbol": "MSFT",
+      "entry_date": "2023-03-24",
+      "exit_date": "2023-05-26",
+      "entry_price": 269.3478,
+      "exit_price": 323.7967,
+      "shares": 83.0292,
+      "net_pnl": 4511.0,
+      "net_return_pct": 20.167,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.6254
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2023-03-30",
+      "exit_date": "2023-06-02",
+      "entry_price": 385.8338,
+      "exit_price": 408.1788,
+      "shares": 58.57,
+      "net_pnl": 1299.44,
+      "net_return_pct": 5.749,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.4984
+    },
+    {
+      "symbol": "MSFT",
+      "entry_date": "2023-06-06",
+      "exit_date": "2023-06-26",
+      "entry_price": 326.4963,
+      "exit_price": 319.7636,
+      "shares": 82.4602,
+      "net_pnl": -565.84,
+      "net_return_pct": -2.1013,
+      "hold_days": 14,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4715
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2023-05-24",
+      "exit_date": "2023-06-27",
+      "entry_price": 119.9458,
+      "exit_price": 115.8291,
+      "shares": 202.6269,
+      "net_pnl": -843.71,
+      "net_return_pct": -3.4708,
+      "hold_days": 23,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5251
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2023-05-26",
+      "exit_date": "2023-08-01",
+      "entry_price": 37.7287,
+      "exit_price": 46.2676,
+      "shares": 697.1285,
+      "net_pnl": 5940.95,
+      "net_return_pct": 22.5831,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.5315
+    },
+    {
+      "symbol": "QQQ",
+      "entry_date": "2023-06-08",
+      "exit_date": "2023-08-08",
+      "entry_price": 341.8765,
+      "exit_price": 362.4472,
+      "shares": 77.0267,
+      "net_pnl": 1573.64,
+      "net_return_pct": 5.9746,
+      "hold_days": 42,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4832
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2023-08-02",
+      "exit_date": "2023-08-11",
+      "entry_price": 45.6407,
+      "exit_price": 41.1869,
+      "shares": 614.7678,
+      "net_pnl": -2748.7,
+      "net_return_pct": -9.7944,
+      "hold_days": 8,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5176
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2023-09-05",
+      "exit_date": "2023-09-07",
+      "entry_price": 185.7192,
+      "exit_price": 172.6247,
+      "shares": 147.6386,
+      "net_pnl": -1943.84,
+      "net_return_pct": -7.0879,
+      "hold_days": 3,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5912
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2023-08-30",
+      "exit_date": "2023-09-18",
+      "entry_price": 48.8403,
+      "exit_price": 42.5314,
+      "shares": 563.0678,
+      "net_pnl": -3562.63,
+      "net_return_pct": -12.9522,
+      "hold_days": 13,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4786
+    },
+    {
+      "symbol": "MSFT",
+      "entry_date": "2023-09-07",
+      "exit_date": "2023-09-21",
+      "entry_price": 323.2456,
+      "exit_price": 311.1964,
+      "shares": 81.9794,
+      "net_pnl": -998.19,
+      "net_return_pct": -3.7661,
+      "hold_days": 11,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.7318
+    },
+    {
+      "symbol": "QQQ",
+      "entry_date": "2023-09-12",
+      "exit_date": "2023-09-21",
+      "entry_price": 367.988,
+      "exit_price": 353.3454,
+      "shares": 72.31,
+      "net_pnl": -1069.24,
+      "net_return_pct": -4.0175,
+      "hold_days": 8,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6365
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2023-07-27",
+      "exit_date": "2023-09-26",
+      "entry_price": 130.3935,
+      "exit_price": 125.9819,
+      "shares": 216.6816,
+      "net_pnl": -967.03,
+      "net_return_pct": -3.422,
+      "hold_days": 43,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6652
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2023-10-11",
+      "exit_date": "2023-10-18",
+      "entry_price": 46.0079,
+      "exit_price": 42.1751,
+      "shares": 549.8018,
+      "net_pnl": -2117.02,
+      "net_return_pct": -8.3676,
+      "hold_days": 6,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6838
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2023-10-12",
+      "exit_date": "2023-10-23",
+      "entry_price": 177.6209,
+      "exit_price": 167.7757,
+      "shares": 143.4021,
+      "net_pnl": -1421.73,
+      "net_return_pct": -5.5806,
+      "hold_days": 8,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6367
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2023-10-11",
+      "exit_date": "2023-10-25",
+      "entry_price": 137.2365,
+      "exit_price": 126.7907,
+      "shares": 184.3186,
+      "net_pnl": -1935.1,
+      "net_return_pct": -7.6485,
+      "hold_days": 11,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6658
+    },
+    {
+      "symbol": "MSFT",
+      "entry_date": "2023-10-19",
+      "exit_date": "2023-11-29",
+      "entry_price": 324.0847,
+      "exit_price": 375.1059,
+      "shares": 76.0245,
+      "net_pnl": 3868.23,
+      "net_return_pct": 15.6969,
+      "hold_days": 29,
+      "exit_reason": "TAKE_PROFIT",
+      "signal_prob": 0.6506
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2023-11-08",
+      "exit_date": "2024-01-02",
+      "entry_price": 179.8699,
+      "exit_price": 184.6631,
+      "shares": 136.2254,
+      "net_pnl": 643.01,
+      "net_return_pct": 2.6237,
+      "hold_days": 37,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6994
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2023-11-13",
+      "exit_date": "2024-01-18",
+      "entry_price": 422.4289,
+      "exit_price": 459.6617,
+      "shares": 58.5539,
+      "net_pnl": 2169.79,
+      "net_return_pct": 8.7705,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.6575
+    },
+    {
+      "symbol": "QQQ",
+      "entry_date": "2023-11-13",
+      "exit_date": "2024-01-18",
+      "entry_price": 370.0134,
+      "exit_price": 406.1797,
+      "shares": 66.8485,
+      "net_pnl": 2407.29,
+      "net_return_pct": 9.7304,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.6503
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2024-01-09",
+      "exit_date": "2024-01-30",
+      "entry_price": 52.1923,
+      "exit_price": 63.0917,
+      "shares": 494.8031,
+      "net_pnl": 5381.67,
+      "net_return_pct": 20.8349,
+      "hold_days": 15,
+      "exit_reason": "TAKE_PROFIT",
+      "signal_prob": 0.5703
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2024-01-19",
+      "exit_date": "2024-01-31",
+      "entry_price": 143.3368,
+      "exit_price": 142.0855,
+      "shares": 189.0278,
+      "net_pnl": -247.32,
+      "net_return_pct": -0.9126,
+      "hold_days": 9,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5356
+    },
+    {
+      "symbol": "MSFT",
+      "entry_date": "2023-11-30",
+      "exit_date": "2024-02-05",
+      "entry_price": 370.0491,
+      "exit_price": 396.207,
+      "shares": 69.1145,
+      "net_pnl": 1797.3,
+      "net_return_pct": 7.0259,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.5647
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2024-03-19",
+      "exit_date": "2024-05-20",
+      "entry_price": 146.7236,
+      "exit_price": 176.2097,
+      "shares": 189.6512,
+      "net_pnl": 5579.82,
+      "net_return_pct": 20.0483,
+      "hold_days": 44,
+      "exit_reason": "TAKE_PROFIT",
+      "signal_prob": 0.5097
+    },
+    {
+      "symbol": "MSFT",
+      "entry_date": "2024-05-21",
+      "exit_date": "2024-05-31",
+      "entry_price": 418.8368,
+      "exit_price": 399.9666,
+      "shares": 70.6469,
+      "net_pnl": -1344.7,
+      "net_return_pct": -4.5436,
+      "hold_days": 8,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4991
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2024-05-07",
+      "exit_date": "2024-06-06",
+      "entry_price": 90.7394,
+      "exit_price": 123.4362,
+      "shares": 316.7094,
+      "net_pnl": 10341.81,
+      "net_return_pct": 35.9793,
+      "hold_days": 22,
+      "exit_reason": "TAKE_PROFIT",
+      "signal_prob": 0.5496
+    },
+    {
+      "symbol": "QQQ",
+      "entry_date": "2024-05-14",
+      "exit_date": "2024-07-03",
+      "entry_price": 436.3625,
+      "exit_price": 481.952,
+      "shares": 65.6638,
+      "net_pnl": 2981.52,
+      "net_return_pct": 10.4035,
+      "hold_days": 35,
+      "exit_reason": "TAKE_PROFIT",
+      "signal_prob": 0.4942
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2024-05-13",
+      "exit_date": "2024-07-15",
+      "entry_price": 506.1769,
+      "exit_price": 547.3808,
+      "shares": 56.295,
+      "net_pnl": 2307.71,
+      "net_return_pct": 8.097,
+      "hold_days": 43,
+      "exit_reason": "TAKE_PROFIT",
+      "signal_prob": 0.5228
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2024-06-11",
+      "exit_date": "2024-07-17",
+      "entry_price": 174.7119,
+      "exit_price": 179.0353,
+      "shares": 181.9574,
+      "net_pnl": 773.8,
+      "net_return_pct": 2.4336,
+      "hold_days": 25,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.482
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2024-08-19",
+      "exit_date": "2024-09-03",
+      "entry_price": 123.8009,
+      "exit_price": 107.5617,
+      "shares": 264.7792,
+      "net_pnl": -4312.05,
+      "net_return_pct": -13.1519,
+      "hold_days": 11,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5148
+    },
+    {
+      "symbol": "MSFT",
+      "entry_date": "2024-09-13",
+      "exit_date": "2024-10-07",
+      "entry_price": 418.6087,
+      "exit_price": 404.3112,
+      "shares": 75.4703,
+      "net_pnl": -1091.46,
+      "net_return_pct": -3.4541,
+      "hold_days": 17,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5364
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2024-08-22",
+      "exit_date": "2024-10-24",
+      "entry_price": 225.8416,
+      "exit_price": 228.3694,
+      "shares": 146.7293,
+      "net_pnl": 357.57,
+      "net_return_pct": 1.0788,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.552
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2024-10-01",
+      "exit_date": "2024-11-15",
+      "entry_price": 166.4755,
+      "exit_price": 169.9293,
+      "shares": 192.5765,
+      "net_pnl": 652.16,
+      "net_return_pct": 2.0338,
+      "hold_days": 34,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5615
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2024-09-30",
+      "exit_date": "2024-12-02",
+      "entry_price": 117.864,
+      "exit_price": 137.9694,
+      "shares": 270.2693,
+      "net_pnl": 5420.03,
+      "net_return_pct": 17.0113,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.5178
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2024-10-08",
+      "exit_date": "2024-12-10",
+      "entry_price": 556.0191,
+      "exit_price": 586.9944,
+      "shares": 57.4527,
+      "net_pnl": 1766.48,
+      "net_return_pct": 5.5287,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.5189
+    },
+    {
+      "symbol": "QQQ",
+      "entry_date": "2024-10-28",
+      "exit_date": "2024-12-18",
+      "entry_price": 492.8524,
+      "exit_price": 510.956,
+      "shares": 67.6865,
+      "net_pnl": 1211.78,
+      "net_return_pct": 3.6318,
+      "hold_days": 37,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6154
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2024-11-29",
+      "exit_date": "2025-01-02",
+      "entry_price": 233.0577,
+      "exit_price": 245.3263,
+      "shares": 143.3754,
+      "net_pnl": 1745.29,
+      "net_return_pct": 5.2221,
+      "hold_days": 23,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.611
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2025-01-07",
+      "exit_date": "2025-01-10",
+      "entry_price": 152.4636,
+      "exit_price": 135.6806,
+      "shares": 224.0525,
+      "net_pnl": -3773.2,
+      "net_return_pct": -11.0435,
+      "hold_days": 3,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5063
+    },
+    {
+      "symbol": "MSFT",
+      "entry_date": "2025-01-23",
+      "exit_date": "2025-01-30",
+      "entry_price": 435.3742,
+      "exit_price": 412.0802,
+      "shares": 76.2358,
+      "net_pnl": -1788.76,
+      "net_return_pct": -5.3882,
+      "hold_days": 6,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5594
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2025-01-22",
+      "exit_date": "2025-02-05",
+      "entry_price": 197.8448,
+      "exit_price": 189.6912,
+      "shares": 168.0827,
+      "net_pnl": -1383.5,
+      "net_return_pct": -4.1595,
+      "hold_days": 11,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4525
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2025-01-22",
+      "exit_date": "2025-02-25",
+      "entry_price": 592.6108,
+      "exit_price": 576.4179,
+      "shares": 56.1149,
+      "net_pnl": -921.78,
+      "net_return_pct": -2.7714,
+      "hold_days": 24,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5636
+    },
+    {
+      "symbol": "QQQ",
+      "entry_date": "2025-01-22",
+      "exit_date": "2025-02-25",
+      "entry_price": 524.4567,
+      "exit_price": 506.7007,
+      "shares": 63.4071,
+      "net_pnl": -1138.94,
+      "net_return_pct": -3.4242,
+      "hold_days": 24,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4224
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2025-02-14",
+      "exit_date": "2025-03-10",
+      "entry_price": 239.7129,
+      "exit_price": 225.8871,
+      "shares": 136.1283,
+      "net_pnl": -1894.77,
+      "net_return_pct": -5.8054,
+      "hold_days": 16,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4159
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2025-06-23",
+      "exit_date": "2025-07-17",
+      "entry_price": 141.9955,
+      "exit_price": 173.0508,
+      "shares": 223.3919,
+      "net_pnl": 6923.41,
+      "net_return_pct": 21.8218,
+      "hold_days": 18,
+      "exit_reason": "TAKE_PROFIT",
+      "signal_prob": 0.7335
+    },
+    {
+      "symbol": "MSFT",
+      "entry_date": "2025-05-30",
+      "exit_date": "2025-07-31",
+      "entry_price": 454.5696,
+      "exit_price": 548.4608,
+      "shares": 69.3923,
+      "net_pnl": 6501.41,
+      "net_return_pct": 20.6067,
+      "hold_days": 43,
+      "exit_reason": "TAKE_PROFIT",
+      "signal_prob": 0.7138
+    },
+    {
+      "symbol": "QQQ",
+      "entry_date": "2025-06-11",
+      "exit_date": "2025-08-14",
+      "entry_price": 531.2392,
+      "exit_price": 575.2177,
+      "shares": 59.6866,
+      "net_pnl": 2611.72,
+      "net_return_pct": 8.2352,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.7288
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2025-07-18",
+      "exit_date": "2025-08-20",
+      "entry_price": 173.0253,
+      "exit_price": 169.9379,
+      "shares": 201.1797,
+      "net_pnl": -634.92,
+      "net_return_pct": -1.8236,
+      "hold_days": 24,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6835
+    },
+    {
+      "symbol": "QQQ",
+      "entry_date": "2025-08-15",
+      "exit_date": "2025-08-20",
+      "entry_price": 575.7038,
+      "exit_price": 555.7415,
+      "shares": 64.2161,
+      "net_pnl": -1296.43,
+      "net_return_pct": -3.5061,
+      "hold_days": 4,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5092
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2025-06-24",
+      "exit_date": "2025-08-26",
+      "entry_price": 594.5863,
+      "exit_price": 634.1236,
+      "shares": 54.1533,
+      "net_pnl": 2127.77,
+      "net_return_pct": 6.6069,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.6847
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2025-08-27",
+      "exit_date": "2025-09-02",
+      "entry_price": 181.3357,
+      "exit_price": 166.731,
+      "shares": 199.5318,
+      "net_pnl": -2928.0,
+      "net_return_pct": -8.0907,
+      "hold_days": 4,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5715
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2025-08-01",
+      "exit_date": "2025-09-03",
+      "entry_price": 188.3201,
+      "exit_price": 225.1352,
+      "shares": 187.9245,
+      "net_pnl": 6902.92,
+      "net_return_pct": 19.5014,
+      "hold_days": 23,
+      "exit_reason": "TAKE_PROFIT",
+      "signal_prob": 0.5647
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2025-08-27",
+      "exit_date": "2025-10-10",
+      "entry_price": 634.1775,
+      "exit_price": 646.9253,
+      "shares": 57.0538,
+      "net_pnl": 712.7,
+      "net_return_pct": 1.9693,
+      "hold_days": 32,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4871
+    },
+    {
+      "symbol": "QQQ",
+      "entry_date": "2025-08-29",
+      "exit_date": "2025-10-10",
+      "entry_price": 570.6001,
+      "exit_price": 588.1296,
+      "shares": 63.5131,
+      "net_pnl": 1098.64,
+      "net_return_pct": 3.0309,
+      "hold_days": 30,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4875
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2025-09-04",
+      "exit_date": "2025-10-10",
+      "entry_price": 228.7875,
+      "exit_price": 235.9765,
+      "shares": 158.7501,
+      "net_pnl": 1126.49,
+      "net_return_pct": 3.1009,
+      "hold_days": 27,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5429
+    },
+    {
+      "symbol": "MSFT",
+      "entry_date": "2025-10-28",
+      "exit_date": "2025-10-30",
+      "entry_price": 544.7322,
+      "exit_price": 520.7396,
+      "shares": 71.1106,
+      "net_pnl": -1721.28,
+      "net_return_pct": -4.4427,
+      "hold_days": 3,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5452
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2025-09-04",
+      "exit_date": "2025-10-31",
+      "entry_price": 237.5107,
+      "exit_price": 275.6232,
+      "shares": 152.9196,
+      "net_pnl": 5812.44,
+      "net_return_pct": 16.0002,
+      "hold_days": 42,
+      "exit_reason": "TAKE_PROFIT",
+      "signal_prob": 0.5236
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2025-11-03",
+      "exit_date": "2025-11-07",
+      "entry_price": 676.4851,
+      "exit_price": 654.6789,
+      "shares": 57.7318,
+      "net_pnl": -1274.28,
+      "net_return_pct": -3.2622,
+      "hold_days": 5,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4078
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2025-10-21",
+      "exit_date": "2025-11-14",
+      "entry_price": 254.0103,
+      "exit_price": 270.3621,
+      "shares": 149.3978,
+      "net_pnl": 2427.25,
+      "net_return_pct": 6.3949,
+      "hold_days": 19,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4567
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2025-11-18",
+      "exit_date": "2025-12-17",
+      "entry_price": 287.0953,
+      "exit_price": 295.4877,
+      "shares": 133.5613,
+      "net_pnl": 1105.34,
+      "net_return_pct": 2.882,
+      "hold_days": 21,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4525
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2025-11-03",
+      "exit_date": "2025-12-18",
+      "entry_price": 269.3548,
+      "exit_price": 268.665,
+      "shares": 144.9934,
+      "net_pnl": -115.62,
+      "net_return_pct": -0.296,
+      "hold_days": 33,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4537
+    },
+    {
+      "symbol": "QQQ",
+      "entry_date": "2025-12-24",
+      "exit_date": "2026-02-04",
+      "entry_price": 619.1084,
+      "exit_price": 601.018,
+      "shares": 62.4044,
+      "net_pnl": -1144.14,
+      "net_return_pct": -2.9608,
+      "hold_days": 28,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5379
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2025-12-24",
+      "exit_date": "2026-02-04",
+      "entry_price": 187.2956,
+      "exit_price": 172.7123,
+      "shares": 206.2785,
+      "net_pnl": -3023.08,
+      "net_return_pct": -7.8231,
+      "hold_days": 28,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4655
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2026-01-08",
+      "exit_date": "2026-02-05",
+      "entry_price": 328.2423,
+      "exit_price": 311.2179,
+      "shares": 117.9232,
+      "net_pnl": -2022.65,
+      "net_return_pct": -5.2244,
+      "hold_days": 20,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4708
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2025-12-08",
+      "exit_date": "2026-02-11",
+      "entry_price": 677.3928,
+      "exit_price": 684.0238,
+      "shares": 58.5388,
+      "net_pnl": 372.23,
+      "net_return_pct": 0.9385,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.4952
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2026-02-05",
+      "exit_date": "2026-02-13",
+      "entry_price": 277.303,
+      "exit_price": 258.1593,
+      "shares": 133.6382,
+      "net_pnl": -2572.64,
+      "net_return_pct": -6.9407,
+      "hold_days": 7,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5332
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2026-02-10",
+      "exit_date": "2026-03-20",
+      "entry_price": 190.7239,
+      "exit_price": 173.693,
+      "shares": 194.7591,
+      "net_pnl": -3331.11,
+      "net_return_pct": -8.966,
+      "hold_days": 28,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5178
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2026-04-13",
+      "exit_date": "2026-04-30",
+      "entry_price": 185.4022,
+      "exit_price": 198.7692,
+      "shares": 193.1423,
+      "net_pnl": 2566.89,
+      "net_return_pct": 7.1668,
+      "hold_days": 14,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5126
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2026-04-09",
+      "exit_date": "2026-05-04",
+      "entry_price": 315.433,
+      "exit_price": 385.8217,
+      "shares": 113.4364,
+      "net_pnl": 7968.73,
+      "net_return_pct": 22.266,
+      "hold_days": 18,
+      "exit_reason": "TAKE_PROFIT",
+      "signal_prob": 0.4613
+    },
+    {
+      "symbol": "QQQ",
+      "entry_date": "2026-04-13",
+      "exit_date": "2026-05-07",
+      "entry_price": 607.4213,
+      "exit_price": 694.2446,
+      "shares": 58.9525,
+      "net_pnl": 5103.1,
+      "net_return_pct": 14.248,
+      "hold_days": 19,
+      "exit_reason": "TAKE_PROFIT",
+      "signal_prob": 0.4928
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2026-05-07",
+      "exit_date": "2026-05-22",
+      "entry_price": 207.6369,
+      "exit_price": 214.0806,
+      "shares": 195.5539,
+      "net_pnl": 1243.59,
+      "net_return_pct": 3.0621,
+      "hold_days": 12,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4023
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2026-04-13",
+      "exit_date": "2026-05-29",
+      "entry_price": 672.1413,
+      "exit_price": 750.128,
+      "shares": 53.276,
+      "net_pnl": 4139.67,
+      "net_return_pct": 11.5581,
+      "hold_days": 34,
+      "exit_reason": "TAKE_PROFIT",
+      "signal_prob": 0.4962
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2026-06-01",
+      "exit_date": "2026-06-05",
+      "entry_price": 749.485,
+      "exit_price": 731.4553,
+      "shares": 55.8745,
+      "net_pnl": -1023.95,
+      "net_return_pct": -2.4446,
+      "hold_days": 5,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.418
+    },
+    {
+      "symbol": "QQQ",
+      "entry_date": "2026-06-02",
+      "exit_date": "2026-06-05",
+      "entry_price": 739.8923,
+      "exit_price": 710.5939,
+      "shares": 56.5195,
+      "net_pnl": -1672.32,
+      "net_return_pct": -3.9982,
+      "hold_days": 4,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.3994
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2026-05-01",
+      "exit_date": "2026-06-09",
+      "entry_price": 278.291,
+      "exit_price": 296.0415,
+      "shares": 142.1615,
+      "net_pnl": 2507.11,
+      "net_return_pct": 6.3358,
+      "hold_days": 27,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.5084
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2026-06-16",
+      "exit_date": "2026-06-26",
+      "entry_price": 748.6813,
+      "exit_price": 717.233,
+      "shares": 54.4711,
+      "net_pnl": -1728.99,
+      "net_return_pct": -4.2388,
+      "hold_days": 8,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4664
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2026-07-09",
+      "exit_date": "2026-07-31",
+      "entry_price": 310.1619,
+      "exit_price": 304.164,
+      "shares": 130.3007,
+      "net_pnl": -797.55,
+      "net_return_pct": -1.973,
+      "hold_days": 17,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4616
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2026-08-04",
+      "exit_date": "2026-09-01",
+      "entry_price": 367.8837,
+      "exit_price": 335.3576,
+      "shares": 110.1388,
+      "net_pnl": -3597.88,
+      "net_return_pct": -8.8779,
+      "hold_days": 21,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.4828
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2026-07-08",
+      "exit_date": "2026-09-09",
+      "entry_price": 739.2795,
+      "exit_price": 757.661,
+      "shares": 54.6025,
+      "net_pnl": 987.33,
+      "net_return_pct": 2.4454,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.5347
+    },
+    {
+      "symbol": "NVDA",
+      "entry_date": "2026-07-13",
+      "exit_date": "2026-09-14",
+      "entry_price": 208.0785,
+      "exit_price": 210.5181,
+      "shares": 195.4911,
+      "net_pnl": 460.55,
+      "net_return_pct": 1.132,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.5193
+    },
+    {
+      "symbol": "QQQ",
+      "entry_date": "2026-08-05",
+      "exit_date": "2026-10-07",
+      "entry_price": 724.5922,
+      "exit_price": 756.0317,
+      "shares": 57.0928,
+      "net_pnl": 1778.06,
+      "net_return_pct": 4.2972,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.5448
+    },
+    {
+      "symbol": "GOOGL",
+      "entry_date": "2026-09-22",
+      "exit_date": "2026-10-21",
+      "entry_price": 357.553,
+      "exit_price": 330.929,
+      "shares": 112.5554,
+      "net_pnl": -3012.17,
+      "net_return_pct": -7.4832,
+      "hold_days": 22,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6119
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2026-09-23",
+      "exit_date": "2026-10-30",
+      "entry_price": 770.6638,
+      "exit_price": 755.1318,
+      "shares": 52.0809,
+      "net_pnl": -824.81,
+      "net_return_pct": -2.0546,
+      "hold_days": 28,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.623
+    },
+    {
+      "symbol": "MSFT",
+      "entry_date": "2026-10-08",
+      "exit_date": "2026-11-02",
+      "entry_price": 529.0529,
+      "exit_price": 506.3525,
+      "shares": 76.0983,
+      "net_pnl": -1743.22,
+      "net_return_pct": -4.329,
+      "hold_days": 18,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6748
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2026-09-02",
+      "exit_date": "2026-11-04",
+      "entry_price": 326.7851,
+      "exit_price": 349.07,
+      "shares": 121.6712,
+      "net_pnl": 2694.99,
+      "net_return_pct": 6.7767,
+      "hold_days": 45,
+      "exit_reason": "TIME_EXIT",
+      "signal_prob": 0.554
+    },
+    {
+      "symbol": "MSFT",
+      "entry_date": "2026-11-05",
+      "exit_date": "2026-11-17",
+      "entry_price": 554.147,
+      "exit_price": 507.2441,
+      "shares": 71.0883,
+      "net_pnl": -3349.34,
+      "net_return_pct": -8.5006,
+      "hold_days": 9,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6089
+    },
+    {
+      "symbol": "AAPL",
+      "entry_date": "2026-11-05",
+      "exit_date": "2026-12-14",
+      "entry_price": 353.7981,
+      "exit_price": 331.5355,
+      "shares": 111.3442,
+      "net_pnl": -2494.07,
+      "net_return_pct": -6.3299,
+      "hold_days": 27,
+      "exit_reason": "STOP_LOSS",
+      "signal_prob": 0.6443
+    },
+    {
+      "symbol": "SPY",
+      "entry_date": "2026-12-28",
+      "exit_date": "2026-12-29",
+      "entry_price": 736.9183,
+      "exit_price": 735.4802,
+      "shares": 51.5538,
+      "net_pnl": -89.32,
+      "net_return_pct": -0.2351,
+      "hold_days": 2,
+      "exit_reason": "END_OF_WINDOW",
+      "signal_prob": 0.4471
+    }
+  ],
+  "runtime_sec": 111.81
+}

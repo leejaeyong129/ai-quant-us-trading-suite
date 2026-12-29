@@ -1,0 +1,10 @@
+[project]
+name = "ai-quant-us-trading-suite"
+version = "1.0.0"
+description = "Deep Learning US Stock & ETF Quant Trading Suite: 3 Strategy Walk-Forward Benchmark + Alpaca Paper/Live Execution"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
